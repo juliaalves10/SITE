@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraria Aurora</title>
+
+    <!-- Fontes e ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+
+    <style>
+        /* Reset e tipografia */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #fdf6e3;
+            color: #333;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: #910b0b;
+            color: #fff;
+            text-align: center;
+            padding: 30px 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.1rem;
+            color: #e0d6f5;
+        }
+
+        /* Container de livros */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        /* Cartões */
+        .card {
+            background: #fff8f0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+        }
+        .card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+        .card-info {
+            padding: 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .card-info h3 {
+            font-family: 'Playfair Display', serif;
+            color: #8b1d1d;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+        .card-info p {
+            flex: 1;
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #d7744b;
+            margin-bottom: 10px;
+        }
+        .btn {
+            text-decoration: none;
+            background: #6b1111;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn:hover { background: #631103; }
+
+        /* Rodapé */
+        footer {
+            background: #771a1a;
+            color: #f1ebeb;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        footer h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+        .footer-links a {
+            color: #ddd;
+            margin: 5px 12px;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 0.95rem;
+        }
+        .footer-links a:hover { color: #fff; }
+        .social a {
+            color: #fff;
+            font-size: 1.8rem;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+        .social a:hover { color: #f4d3ff; }
+        footer p { margin-top: 25px; font-size: 0.9rem; color: #ccc; }
+    </style>
+</head>
+
+<body>
+
+<!-- Cabeçalho -->
+<header>
+    <h1>Livraria Aurora</h1>
+    <p>Descubra o prazer da leitura com nossos livros selecionados</p>
+</header>
+
+<!-- Produtos -->
+<section class="container">
+
+    <!-- Card 1 -->
+    <div class="card">
+        <img src="img/Livros-de-Colleen-Hoover-8.jpg" alt="Coleção">
+        <div class="card-info">
+            <h3>Caso perdido</h3>
+            <p>Coleção Colleen Hoover</p>
+            <div class="price">R$ 150,90</div>
+            <a href="https://www.exemplo.com/comprar/caso-perdido" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <img src="img/Livros-de-Colleen-Hoover-10.jpg" alt="As Crônicas de Avalon">
+        <div class="card-info">
+            <h3>As mil partes do meu coração</h3>
+            <p>Colleen Hoover</p>
+            <div class="price">R$ 30,90</div>
+            <a href="https://www.exemplo.com/comprar/as-mil-partes-do-meu-coracao" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <img src="img/br-11134207-7r98o-lwu6432baqbj39.jpg" alt="A Arte da Calma">
+        <div class="card-info">
+            <h3>Verity</h3>
+            <p>Colleen Hoover Edição limitada</p>
+            <div class="price">R$ 50,99</div>
+            <a href="https://www.exemplo.com/comprar/verity" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+        <img src="img/61yYAtbVCYL._SY522_.jpg" alt="Segredos do Tempo">
+        <div class="card-info">
+            <h3>Assim que acaba</h3>
+            <p>Colleen Hoover Edição limitada</p>
+            <div class="price">R$ 100,00</div>
+            <a href="https://www.exemplo.com/comprar/assim-que-acaba" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+        <img src="img/1458387113.jpg" alt="Mundos Invisíveis">
+        <div class="card-info">
+            <h3>O homem de Giz</h3>
+            <p>Britânica C.J</p>
+            <div class="price">R$ 20,90</div>
+            <a href="https://www.exemplo.com/comprar/o-homem-de-giz" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="card">
+        <img src="img/BIB.jpg" alt="Chamas da Mudança">
+        <div class="card-info">
+            <h3>Biblioteca da meia noite</h3>
+            <p>Matt Haig</p>
+            <div class="price">R$ 35,90</div>
+            <a href="https://www.exemplo.com/comprar/biblioteca-da-meia-noite" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="card">
+        <img src="img/9788501117656.png" alt="O Guardião das Sombras">
+        <div class="card-info">
+            <h3>A corrente</h3>
+            <p>Adrian McKinty</p>
+            <div class="price">R$ 20,90</div>
+            <a href="https://www.exemplo.com/comprar/a-corrente" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="card">
+        <img src="img/IT.webp" alt="Poemas para o Amanhã">
+        <div class="card-info">
+            <h3>It Coisa</h3>
+            <p>Stephen King</p>
+            <div class="price">R$ 32,90</div>
+            <a href="https://www.exemplo.com/comprar/it-coisa" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <!-- Card 9 -->
+    <div class="card">
+        <img src="img/61iLVUFzF-S._SY342_.jpg" alt="Além das Estrelas">
+        <div class="card-info">
+            <h3>Para todos os garotos que já amei</h3>
+            <p>Regiane Winarsk</p>
+            <div class="price">R$ 170,00</div>
+            <a href="https://www.exemplo.com/comprar/para-todos-os-garotos" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <!-- Card 10 -->
+    <div class="card">
+        <img src="img/81Q11TuUR3L._SY425_.jpg" alt="Caminhos do Destino">
+        <div class="card-info">
+            <h3>A cinco passos de você</h3>
+            <p>Mikki Daughtry</p>
+            <div class="price">R$ 47,90</div>
+            <a href="https://www.exemplo.com/comprar/a-cinco-passos-de-voce" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+    <!-- Card 11 -->
+    <div class="card">
+        <img src="img/41yToN1cOML._SY445_SX342_ML2_.jpg" alt="A Arte da Calma">
+        <div class="card-info">
+            <h3>A culpa é das estrelas</h3>
+            <p>Renata Pettengill</p>
+            <div class="price">R$ 39,90</div>
+            <a href="https://www.exemplo.com/comprar/a-culpa-e-das-estrelas" class="btn" target="_blank">Comprar</a>
+        </div>
+    </div>
+
+</section>
+
+<!-- Rodapé -->
+<footer>
+    <h3>Livraria Aurora</h3>
+    <div class="footer-links">
+        <a href="#">Sobre nós</a>
+        <a href="#">Contato</a>
+        <a href="#">Política de privacidade</a>
+        <a href="#">Termos de uso</a>
+    </div>
+    <div class="social">
+        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+    <p>&copy; 2025 Livraria Aurora. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
